@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node -e \"const fs=require('fs');fs.writeFileSync('og-preview.png',Buffer.from(fs.readFileSync('og-preview.png.b64','utf8'),'base64'))\"",
+  "outputDirectory": "."
+}
